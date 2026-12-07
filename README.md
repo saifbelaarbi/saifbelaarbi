@@ -1,174 +1,39 @@
-# 🛡️ Cybersecurity Professional
+# SaifEddine Belarbi
 
-**SOC Engineer • Penetration Tester • Red & Blue Team Operator**
+**Senior SOC Analyst** · SIEM · Detection Engineering · SOAR · Incident Response  
+Tunisia · [saifbelaarbi.github.io](https://saifbelaarbi.github.io) · [LinkedIn](https://linkedin.com/in/belarbisaif) · [Email](mailto:saifeddinne.belaarbi@outlook.com)
 
----
+I build and run security operations. I am a senior SOC analyst at **Ooredoo Tunisia**, a national telecom operator, where I onboard log sources, write correlation rules and automate triage with SOAR. Before that I spent 4+ years at **SAMA Partners**, a German-headquartered managed security services provider, where I co-founded the Tunis SOC and led it at 5–7 analysts.
 
-## 📊 Quick Stats
+Outside work I build detection-as-code and AI agents for the SOC.
 
-<div align="center">
+### What I work on
 
-![Years Experience](https://img.shields.io/badge/Experience-4%2B%20Years-00d084?style=for-the-badge&logo=github)
-![SOC Analysts Led](https://img.shields.io/badge/SOC%20Team-5–7%20Analysts-00d084?style=for-the-badge&logo=github)
-![Clients Secured](https://img.shields.io/badge/Clients%20Secured-3%2B%20Enterprise-00d084?style=for-the-badge&logo=github)
-![Incidents Handled](https://img.shields.io/badge/Incidents%20Handled-30%2B-00d084?style=for-the-badge&logo=github)
+- **Detection engineering:** correlation rules, log parsing and tuning across LogRhythm, IBM QRadar, Wazuh and Elastic Stack (300+ custom rules shipped to production)
+- **SOAR and automation:** FortiSOAR, Shuffle, IBM Resilient and n8n playbooks for enrichment, triage and response
+- **Incident response:** 50+ investigations end to end, 5+ of them critical, backed by a 50+ playbook IR library
+- **Offensive security:** 20+ penetration tests across Active Directory, web applications and WAF-protected targets
+- **AI for the SOC:** local LLMs, RAG over playbooks, and analyst agents wired into real SIEM and case-management tools
 
-</div>
+### Open-source projects
 
----
+**[EVTX-Wazuh-rules](https://github.com/saifbelaarbi/EVTX-Wazuh-rules)** · Python  
+Builds a MITRE ATT&CK-mapped Wazuh ruleset from Windows EVTX attack samples and SigmaHQ: 3,260 rules covering 288 techniques and all 12 tactics, validated by offline simulation and by CI against a live Wazuh manager. Two Claude agents onboard any new log source, one writing the decoder and one the rules.  
+[Live coverage dashboard](https://saifbelaarbi.github.io/EVTX-Wazuh-rules/)
 
-## 🎯 About Me
+**[SOC Co-Pilot](https://github.com/saifbelaarbi/soc-co-pilot.01beta)** · Python, FastAPI  
+An LLM agent that triages Wazuh alerts end to end. It queries Wazuh and DFIR-IRIS, pulls the matching playbook through RAG, builds an evidence chain and posts the summary to Teams or Discord. Write actions wait for analyst confirmation and every step is audit-logged. Runs on Ollama, Claude or GPT.
 
-Cybersecurity professional with **4+ years** of hands-on experience building **SOC teams from the ground up**, deploying **enterprise SIEM platforms** (IBM QRadar, Wazuh, ELK Stack), conducting **penetration tests** across critical infrastructure, and leading **incident response** operations.
+### Toolbox
 
-**Telecom Engineering background** with deep expertise spanning:
-- 🔍 **Offensive Security** — Web app testing, AD/DNS penetration testing, vulnerability assessments
-- 🛡️ **Defensive Security** — SIEM deployment, threat hunting, incident response, security architecture
-- 🤖 **AI-Enabled Security** — LLM integration for SOC analyst augmentation
-- 📋 **Compliance & Standards** — ISO 27001, NIST CSF, IEC 62443, MITRE ATT&CK
+**SIEM and detection:** LogRhythm, IBM QRadar, Wazuh, Elastic Stack, Splunk, Suricata, Sysmon, Sigma  
+**SOAR, DFIR and threat intel:** FortiSOAR, Shuffle, IBM Resilient, n8n, DFIR-IRIS, TheHive, MISP, IntelOwl  
+**Offensive and vulnerability management:** Burp Suite, Nmap, Nuclei, SQLMap, Nessus, OpenVAS  
+**Network and identity:** FortiGate, Palo Alto, F5 BIG-IP, Microsoft Entra ID, Microsoft 365  
+**Code:** Python, PowerShell, Bash, SQL  
+**Frameworks:** MITRE ATT&CK, NIST CSF, ISO/IEC 27001
 
----
+### Credentials
 
-## 💼 Professional Experience
-
-### **SAMA PARTNERS Business Solutions** — Security Consultant
-**Oct 2022 — Present** | Tunis, TN · HQ Mannheim, DE
-
-Co-founded and led the **SOC Tunisia team**, scaling from zero to **5–7 analysts** with daily/weekly operational cadence.
-
-**Key Achievements:**
-- ✅ Deployed & administered **IBM QRadar SIEM** across multi-client environments (Wincollect, Event Collectors, Sigma rules)
-- ✅ Built **Wazuh SIEM clusters** with load-balancing, Kafka integration, and Symantec SES log ingestion
-- ✅ Designed **ELK Stack** architecture with **25+ custom detection use-cases** and correlation rules
-- ✅ Led **5+ penetration testing engagements** (web apps, AD/DNS, GitLab, security audits)
-- ✅ Managed **30+ real-world security incidents** (DDoS, VPN brute force, ransomware, email impersonation)
-- ✅ Pioneered **AI-Agent integration** into Wazuh for SOC analyst augmentation
-- ✅ Organized & designed **3 CTF competitions** (2022, 2023, 2025) with AWS infrastructure
-
-**Key Clients:**
-- **El Amana Takaful** — Full SOC deployment · Palo Alto firewall integration · Incident response
-- **Tunisie Clearing** — Co-managed SOC · Wazuh + Kafka pipeline
-- **EDLIGO** — White-box VAPT · Nessus scanning · Burp Suite testing
-- **VERMEG** — GitLab penetration testing · BCP testing with Datadog/Nagios
-- **CETIME / ICOSNET** — Technical security audits
-- **STEG** — SOC capability demonstration
-
----
-
-### **SAMA PARTNERS Business Solutions** — Cybersecurity Intern (PFE)
-**Feb 2022 — Sep 2022** | Tunis, TN
-
-End-of-study project: Designed and implemented an **open-source SOC** on bare-metal **ELK Stack**, evaluated by SUP'COM academic jury.
-
-**Deliverables:**
-- ✅ Full **ELK Stack architecture** (Elasticsearch, Logstash, Kibana) on bare-metal servers
-- ✅ **25+ security detection use-cases** and correlation rules for real-time threat detection
-- ✅ PFE thesis and final presentation to academic jury
-- ✅ Participated in QRadar lab setup and SOC architecture discussions
-
----
-
-## 🛠️ Technical Skills
-
-### **SIEM & Detection**
-- **IBM QRadar** (deployment, administration, Wincollect, Event Collectors, Sigma rules)
-- **Wazuh** (cluster deployment, rules, vulnerability detection, Kafka integration)
-- **ELK Stack** (Elasticsearch, Logstash, Kibana, custom detection rules)
-- **Splunk** · **Sigma Rules** · **Threat Hunting**
-
-### **Offensive Security**
-- **Penetration Testing** — Burp Suite, Nessus, Nmap, Metasploit, SQLMap
-- **Active Directory** — AD/DNS penetration testing, Kerberos attacks, lateral movement
-- **OWASP Top 10** · **Web Application Security** · **Vulnerability Assessment (VAPT)**
-
-### **Network & Endpoint Security**
-- **Firewalls** — Palo Alto GlobalProtect, FortiGate, Checkpoint, PfSense
-- **Endpoint Security** — Symantec SES, ESET, Sysmon, Windows Defender, EDR concepts
-- **Network Monitoring** — Kafka, Syslog, Wincollect, VPN, DNS, RADIUS
-
-### **Frameworks & Standards**
-- **MITRE ATT&CK** · **ISO 27001 / 27033** · **NIST CSF** · **IEC 62443** · **CVSS v3**
-
-### **Scripting & Automation**
-- **Python** · **PowerShell** · **Bash** · **Sigma Rules** · **SOAR Concepts**
-
-### **Cloud & Platforms**
-- **AWS** · **Docker** · **VMware** · **Linux Server Admin** · **Windows / Active Directory**
-
----
-
-## 🏆 Certifications
-
-| Certification | Issuer | Year |
-|---|---|---|
-| **ECIH v3** — Certified Incident Handler | EC-Council | 2024 |
-| **CEH v13** — Certified Ethical Hacker | EC-Council | 2024 |
-| **ISO/IEC 27033 LNSM** — Lead Network Security Manager | PECB | 2024 |
-| **Lead Cybersecurity Manager** | PECB | 2023 |
-| **Lead SCADA Security Manager** | PECB | 2023 |
-| **CompTIA Security+** | CompTIA | 2023 |
-
----
-
-## 📂 Featured Open-Source Projects
-
-### 🤖 **wazuh-ai-agent**
-Embeds an **LLM-driven analyst agent** into Wazuh for alert triage, MITRE ATT&CK mapping, and automated response suggestions.
-- **Tech:** Python, Wazuh, LLM Integration
-- ⭐ 42 stars | 🌿 3 branches
-
-### 🔍 **elk-soc-bare-metal**
-Full bare-metal **SOC implementation** with **25+ correlation rules** and detection use-cases. PFE project evaluated by SUP'COM.
-- **Tech:** ELK Stack, Sigma Rules, Detection Engineering
-- ⭐ 28 stars | 🌿 2 branches
-
-### 🔐 **ad-dns-pentest-toolkit**
-Documented pentest workflow & helpers for **Active Directory and DNS engagements** with reporting templates.
-- **Tech:** Active Directory, DNS, PowerShell
-- ⭐ 19 stars | 🌿 1 branch
-
-### 🪟 **windows-hardening**
-Comprehensive **Windows hardening documentation**, GPO templates, and security baselines for enterprise deployments.
-- **Tech:** Windows, Group Policy, Security
-- ⭐ 15 stars | 🌿 1 branch
-
----
-
-## 🎓 Education
-
-**SUP'COM — Ecole Supérieure des Communications de Tunis**
-- **Degree:** Telecommunication Engineering (2022)
-- **PFE:** "Implementation of an Open-Source SOC based on ELK Stack"
-- **Supervisors:** Belhassen Jerbi (Industry), Ahmed Jouini, Dr. Yosra Lakhdhar (Academic)
-
----
-
-## 🌐 Let's Connect
-
-> **For inquiries about SOC operations, penetration testing, security consulting, or collaboration opportunities, please reach out via email.**
-
-📧 **Email:** [Contact via email for full details]  
-🔗 **LinkedIn:** [linkedin.com/in/belarbisaif](https://linkedin.com/in/belarbisaif)  
-💻 **GitHub:** [github.com/saifbelaarbi](https://github.com/saifbelaarbi)
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=saifbelaarbi&theme=dark&hide_border=true&background=0D1117&stroke=00D084&ring=00D084&fire=00D084&currStreakNum=E6E8EC&sideNums=E6E8EC&currStreakLabel=E6E8EC&sideLabels=8A8F99&dates=8A8F99)](https://github.com/saifbelaarbi)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saifbelaarbi&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00D084&text_color=E6E8EC&hide=html,css)](https://github.com/saifbelaarbi)
-
-</div>
-
----
-
-<div align="center">
-
-**Built with security expertise. Committed to defending critical infrastructure.**
-
-*For full CV and professional details, please contact via email.*
-
-</div>
+Cisco Certified CyberOps Associate · IBM Resilient SOAR Foundations  
+National Engineering Diploma in Telecommunications, Cyber Security & Defense, SUP'COM (2022)

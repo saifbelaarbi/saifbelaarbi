@@ -1,9 +1,9 @@
 # SaifEddine Belarbi
 
-**Senior SOC Analyst & Team Lead** · SIEM · Detection Engineering · SOAR · Incident Response  
+**Senior SOC Analyst** · SIEM · Detection Engineering · SOAR · Incident Response  
 Tunisia · [saifbelaarbi.github.io](https://saifbelaarbi.github.io) · [LinkedIn](https://linkedin.com/in/belarbisaif) · [Email](mailto:saifeddinne.belaarbi@outlook.com)
 
-I build and run security operations. I lead a SOC analyst team at **Ooredoo Tunisia**, a national telecom operator, where I onboard log sources, write correlation rules and automate triage with SOAR. Before that I spent 4+ years at **SAMA Partners**, a German-headquartered managed security services provider, where I co-founded the Tunis SOC and led it at 5–7 analysts.
+I build and run security operations. I am a senior SOC analyst at **Ooredoo Tunisia**, a national telecom operator, where I onboard log sources, write correlation rules and automate triage with SOAR. Before that I spent 4+ years at **SAMA Partners**, a German-headquartered managed security services provider, where I co-founded the Tunis SOC and led it at 5–7 analysts.
 
 Outside work I build detection-as-code and AI agents for the SOC.
 
